@@ -1,0 +1,17 @@
+{
+  "name": "肖一招 / YIZHAO XIAO",
+  "headline": ["软件、安全与", "可靠的工具。"],
+  "summary": "武汉大学网络空间安全本科生，关注软件工程、内容安全与开发者工具。",
+  "education": {"school":"武汉大学","major":"网络空间安全","degree":"工学学士","period":"2022.09 — 2026.06","gpa":"3.71 / 4.0"},
+  "experience": [
+    {"date":"2025.08 — 2025.11","title":"软件开发实习生","place":"深圳证券信息有限公司 · 数据中心","body":"设计公告数据自动验证流水线，使用 Playwright、asyncio 与 APScheduler 将验证时间从数小时缩短至十分钟以内。"},
+    {"date":"2025.07 — 2025.08","title":"软件工程实习生","place":"上海合悦信息技术有限公司 · 技术部","body":"将指纹识别算法封装为 C++ API 并集成到跨平台 SDK，完成性能基准与客户端验证。"}
+  ],
+  "projects": [
+    {"title":"AIGCGuard","body":"基于场景图的 AIGC 不安全内容检测与合规修复系统；Vue 3、Flask 与 Docker。"},
+    {"title":"智能考勤系统","body":"集成人脸识别、YOLOv8 与云端活体检测的 B/S 考勤应用。"},
+    {"title":"Goshawk 复现与评估","body":"复现 S&P 2022 内存破坏检测工具，在自建测试集达到 83.3% 检出率。"}
+  ],
+  "toolkit": "C/C++ · Python · JavaScript/TypeScript · Vue 3 · Docker · Flask · Playwright",
+  "research": ["J. Phys.: Conf. Ser. 2785 (2024) 012094","GRE 327 · TOEFL 108 · CET-6 639"]
+}
