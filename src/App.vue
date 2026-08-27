@@ -14,7 +14,7 @@ const onPrint = () => window.print()
 
 <template>
   <SiteHeader />
-  <main class="shell no-print-target">
+  <main class="shell no-print-target reveal">
     <!-- action bar (hidden in print) -->
     <div class="no-print flex items-center justify-between mb-10 gap-4 flex-wrap">
       <div class="flex gap-1 p-1 border border-line rounded-sm">
@@ -45,7 +45,7 @@ const onPrint = () => window.print()
 
       <!-- web resume view -->
       <article v-else key="web" class="max-w-read mx-auto">
-        <header class="resume-head grid gap-10 items-end pb-10 border-b border-line
+        <header class="resume-head grid gap-10 items-end pb-10 border-b border-line reveal
                         md:grid-cols-[1fr_170px]">
           <div>
             <p class="eyebrow">{{ content.name }}</p>
@@ -59,13 +59,13 @@ const onPrint = () => window.print()
             class="w-full grayscale border border-line md:w-[170px]">
         </header>
 
-        <section class="resume-section border-t border-line py-10">
+        <section class="resume-section border-t border-line py-10 reveal" style="animation-delay:.1s">
           <p class="eyebrow">Education</p>
           <h2 class="font-display font-medium text-[1.8rem] my-1">{{ content.education.school }} · {{ content.education.major }}</h2>
           <p class="text-muted leading-relaxed">{{ content.education.degree }}，{{ content.education.period }} · GPA {{ content.education.gpa }}</p>
         </section>
 
-        <section class="resume-section border-t border-line py-10">
+        <section class="resume-section border-t border-line py-10 reveal" style="animation-delay:.18s">
           <p class="eyebrow">Experience</p>
           <article v-for="item in content.experience" :key="item.place"
             class="resume-item grid gap-8 py-6 border-b border-line last:border-b-0
@@ -79,7 +79,7 @@ const onPrint = () => window.print()
           </article>
         </section>
 
-        <section class="resume-section border-t border-line py-10">
+        <section class="resume-section border-t border-line py-10 reveal" style="animation-delay:.26s">
           <p class="eyebrow">Selected projects</p>
           <article v-for="item in content.projects" :key="item.title"
             class="resume-item grid gap-8 py-6 border-b border-line last:border-b-0
@@ -92,8 +92,7 @@ const onPrint = () => window.print()
           </article>
         </section>
 
-        <section class="columns grid gap-[5vw] border-t border-line pt-8
-                        md:grid-cols-2">
+        <section class="columns grid gap-[5vw] border-t border-line pt-8 reveal md:grid-cols-2" style="animation-delay:.34s">
           <div>
             <p class="eyebrow">Toolkit</p>
             <p class="text-muted leading-relaxed">{{ content.toolkit }}</p>
